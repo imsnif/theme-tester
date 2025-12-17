@@ -73,22 +73,22 @@ impl ZellijPlugin for State {
                 .color_range(0, 16..=20)
                 .color_range(1, 22..=26)
                 .color_range(2, 28..=32)
-                .color_range(3, 33..=38),
+                .color_range(3, 34..=38),
         ], 0, 11, None, None);
  
         print_text_with_coordinates(Text::new("# Text"), 0, 18, None, None);
         print_text_with_coordinates(Text::new("not selected no emp emp 0 emp 1 emp 2 emp 3")
-            .color_range(0, 19..=23)
-            .color_range(1, 25..=29)
-            .color_range(2, 31..=35)
-            .color_range(3, 36..=42),
+            .color_range(0, 20..=24)
+            .color_range(1, 26..=30)
+            .color_range(2, 32..=36)
+            .color_range(3, 38..=42),
         0, 19, None, None);
         print_text_with_coordinates(Text::new("selected no emp emp 0 emp 1 emp 2 emp 3")
             .selected()
             .color_range(0, 16..=20)
             .color_range(1, 22..=26)
             .color_range(2, 28..=32)
-            .color_range(3, 33..=38),
+            .color_range(3, 34..=38),
         0, 20, None, None);
 
     }
